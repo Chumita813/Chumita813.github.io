@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Prevención Ciberseguridad</title>
+</head>
+<body>
+    <script src="design.js"></script>
+    <header>
+        <div class="contenidoCabeza">
+            <div class="Logo">
+
+                <!-- Logo implementado usando una imagen vectorial SVG basada en la imagen proporcionada -->
+                <img src="Imagenes/hombrenuevo.png" alt="Hombres Nuevos - Proyecto Bolivia">
+            </div>
+            <nav class="navegacion">
+                <a onclick="showPage('inicio')">🏠 Inicio</a>
+                <a onclick="showPage('jovenes')">👥 Guía Jóvenes</a>
+                <a onclick="showPage('padres')">👨‍👩‍👧‍👦 Guía Padres</a>
+                <a onclick="showPage('adultos')">👴 Guía Adultos</a>
+            </nav>
+        </div>  
+    </header>
+
+    <main>
+        <!-- Página de Inicio -->
+        <div id="inicio" class="page active">
+            <div class="ImagenFondo">
+                <h3>CIBERSEGURIDAD AL ALCANCE DE TODOS</h3>   
+            </div>
+            <div class="ContenidoPrincipal">
+                <section id="SeccionIntro">
+                    <h2>Bienvenidos a nuestro sitio de prevención de ciberseguridad</h2>
+                    <p>En la era digital actual, la ciberseguridad es más importante que nunca. Nuestro objetivo es proporcionar información y recursos para ayudar a protegerte a ti y a tus seres queridos en línea.</p>
+                    <p><strong>🎯 Explora nuestras guías especializadas:</strong> Haz clic en <em>Guía Jóvenes</em>, <em>Guía Padres</em> o <em>Guía Adultos</em> en el menú superior para acceder a consejos específicos y estrategias de protección adaptadas a cada grupo.</p>
+                    <p>Recuerda, la prevención es la mejor defensa contra las amenazas cibernéticas. ¡Navega con seguridad!</p>
+                    
+                    <div class="consejo-box">
+                        <p>💡 Consejo: Haz clic en cualquiera de las guías del menú para descubrir consejos detallados de ciberseguridad</p>
+                    </div>
+                </section>
+
+                <section id="TarjetasRiesgos">
+                    <div class="Tarjetas">
+                        <span class="IconoRiesgo">📱</span>
+                        <h3>Códigos QR Fraudulentos</h3>
+                        <p>Los estafadores reemplazan códigos QR legítimos con versiones maliciosas que te dirigen a sitios web falsos para robar tu información personal o instalar malware en tu dispositivo.</p>
+                        <ul>
+                            <li>Verifica la fuente antes de escanear</li>
+                            <li>Usa aplicaciones de escaneo seguras</li>
+                            <li>Revisa la URL antes de ingresar datos</li>
+                        </ul>
+                    </div>
+
+                    <div class="TarjetaWeb">
+                        <span class="IconoRiesgo">🌐</span>
+                        <h3>Páginas Web Falsas</h3>
+                        <p>Sitios web que imitan páginas legítimas de bancos, tiendas o servicios para robar credenciales e información financiera.</p>
+                        <ul>
+                            <li>Verifica la URL cuidadosamente</li>
+                            <li>Busca el candado de seguridad (https)</li>
+                            <li>Evita hacer clic en enlaces sospechosos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="Tarjeta">
+                        <span class="IconoRiesgo">📧</span>
+                        <h3>Phishing por Email</h3>
+                        <p>Correos electrónicos fraudulentos que se hacen pasar por empresas conocidas para obtener tu información personal.</p>
+                        <ul>
+                            <li>Verifica el remitente real</li>
+                            <li>No hagas clic en enlaces sospechosos</li>
+                            <li>Contacta directamente a la empresa</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="Tarjeta">
+                        <span class="IconoRiesgo">💳</span>
+                        <h3>Fraudes de Pago</h3>
+                        <p>Estafas que involucran pagos falsos, transferencias fraudulentas o robo de información de tarjetas de crédito.</p>
+                        <ul>
+                            <li>Usa métodos de pago seguros</li>
+                            <li>Verifica antes de transferir dinero</li>
+                            <li>Revisa regularmente tus estados de cuenta</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="SeccionEstadisticas">
+                    <h2>Estadísticas De Fraudes Digitales</h2>
+                    <p class="estadisticas-header">
+                        📚 Accede a nuestras guías especializadas haciendo clic en el menú superior
+                    </p>
+                    <div class="EstadisticasGrid">
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">78%</div>
+                            <p>De las personas han recibido intentos de phishing</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">$2.4B</div>
+                            <p>Perdidos por fraudes QR en 2023</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">45%</div>
+                            <p>De adultos mayores han sido víctimas de fraudes</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">67%</div>
+                            <p>De jóvenes no verifican URLs</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Página de Jóvenes -->
+        <div id="jovenes" class="page">
+            <div class="page-content">
+                <div class="page-header">
+                    <h1 class="page-title">🔒 Ciberseguridad para Jóvenes</h1>
+                    <p class="page-subtitle">Mantente seguro mientras disfrutas del mundo digital. Aprende a protegerte en redes sociales, videojuegos y navegación web.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3><span class="card-icon">🔐</span> Contraseñas Seguras</h3>
+                        <ul>
+                            <li>Usa al menos 12 caracteres</li>
+                            <li>Combina letras, números y símbolos</li>
+                            <li>No uses la misma contraseña para todo</li>
+                            <li>Considera usar un gestor de contraseñas</li>
+                            <li>Cambia contraseñas comprometidas inmediatamente</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">📱</span> Redes Sociales</h3>
+                        <ul>
+                            <li>Revisa tu configuración de privacidad regularmente</li>
+                            <li>No aceptes solicitudes de desconocidos</li>
+                            <li>Piensa antes de compartir ubicación</li>
+                            <li>No publiques información personal sensible</li>
+                            <li>Usa autenticación de dos factores</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">🎮</span> Gaming Seguro</h3>
+                        <ul>
+                            <li>No compartas información personal con otros jugadores</li>
+                            <li>Reporta comportamientos tóxicos o sospechosos</li>
+                            <li>Usa configuraciones de privacidad del juego</li>
+                            <li>Ten cuidado con las compras dentro del juego</li>
+                            <li>Desconfía de "regalos" o ofertas demasiado buenas</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">💬</span> Mensajería Segura</h3>
+                        <ul>
+                            <li>No hagas clic en enlaces desconocidos</li>
+                            <li>Verifica la identidad de quien te escribe</li>
+                            <li>No compartas códigos de verificación</li>
+                            <li>Usa aplicaciones de mensajería cifrada</li>
+                            <li>Reporta mensajes sospechosos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🚨 ¡Cuidado con el Phishing!</h3>
+                    <p>Nunca hagas clic en enlaces sospechosos o descargues archivos de fuentes desconocidas. Los ciberdelincuentes usan mensajes falsos para robar tu información. Siempre verifica la fuente antes de actuar.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>📧 Correos Electrónicos Sospechosos</h3>
+                    <p>Las empresas legítimas nunca te pedirán contraseñas por email. Si recibes un correo urgente pidiendo datos personales, contacta directamente a la empresa por teléfono o su sitio web oficial.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🌐 WiFi Público</h3>
+                    <p>Evita acceder a cuentas importantes cuando uses WiFi público. Estos networks pueden ser inseguros. Si es necesario, considera usar una VPN para proteger tu conexión.</p>
+                </div>
+
+                <div class="warning-box">
+                    <h3>⚠️ Señales de Alerta</h3>
+                    <p>Si recibes mensajes de "ganaste un premio", "tu cuenta será cerrada" o "haz clic aquí urgentemente", probablemente sea una estafa. Siempre verifica directamente con la empresa oficial antes de proporcionar cualquier información.</p>
+                </div>
+
+                <section class="SeccionEstadisticas">
+                    <h2>Herramientas de Protección</h2>
+                    <div class="EstadisticasGrid">
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">2FA</div>
+                            <p>Autenticación de Dos Factores - Actívala en todas tus cuentas importantes</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">🔄</div>
+                            <p>Mantén tu antivirus y sistema operativo siempre actualizados</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">🛡️</div>
+                            <p>Usa navegadores con bloqueadores de anuncios y anti-phishing</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">📱</div>
+                            <p>Descarga apps solo de tiendas oficiales (App Store, Google Play)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="back-btn-container">
+                    <button class="btn" onclick="showPage('inicio')">← Volver al Inicio</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página de Padres -->
+        <div id="padres" class="page">
+            <div class="page-content">
+                <div class="page-header">
+                    <h1 class="page-title">👨‍👩‍👧‍👦 Ciberseguridad para Padres</h1>
+                    <p class="page-subtitle">Protege a tu familia y educa a tus hijos sobre los riesgos digitales. Herramientas y consejos para crear un entorno digital seguro en casa.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3><span class="card-icon">👶</span> Control Parental</h3>
+                        <ul>
+                            <li>Configura controles parentales en dispositivos</li>
+                            <li>Establece límites de tiempo de pantalla</li>
+                            <li>Supervisa las aplicaciones instaladas</li>
+                            <li>Usa filtros de contenido apropiados para la edad</li>
+                            <li>Revisa regularmente el historial de navegación</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">💬</span> Comunicación Familiar</h3>
+                        <ul>
+                            <li>Habla abiertamente sobre seguridad digital</li>
+                            <li>Enseña a reportar situaciones incómodas</li>
+                            <li>Establece reglas claras de uso de internet</li>
+                            <li>Crea un ambiente de confianza</li>
+                            <li>Mantén conversaciones regulares sobre sus actividades online</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">🏠</span> Seguridad del Hogar</h3>
+                        <ul>
+                            <li>Protege tu red WiFi con contraseñas fuertes</li>
+                            <li>Mantén actualizados todos los dispositivos</li>
+                            <li>Usa antivirus en computadoras familiares</li>
+                            <li>Configura copias de seguridad automáticas</li>
+                            <li>Protege dispositivos IoT (cámaras, asistentes)</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">💰</span> Protección Financiera</h3>
+                        <ul>
+                            <li>No guardes información bancaria en navegadores</li>
+                            <li>Monitorea regularmente tus cuentas</li>
+                            <li>Enseña a tus hijos sobre estafas online</li>
+                            <li>Usa tarjetas con límites para compras online</li>
+                            <li>Configura alertas de transacciones</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🎯 Educación Digital</h3>
+                    <p>La mejor protección es la educación. Enseña a tus hijos a reconocer intentos de estafa, la importancia de la privacidad online y cómo comportarse responsablemente en internet. Conviértete en su guía digital.</p>
+                </div>
+
+                <div class="warning-box">
+                    <h3>🚨 Señales de Problemas</h3>
+                    <p>Mantente alerta si tus hijos se vuelven reservados sobre sus actividades online, reciben regalos inesperados, o muestran cambios súbitos de comportamiento. Estos pueden ser indicadores de situaciones peligrosas.</p>
+                </div>
+
+                <div class="back-btn-container">
+                    <button class="btn" onclick="showPage('inicio')">← Volver al Inicio</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página de Adultos Mayores -->
+        <div id="adultos" class="page">
+            <div class="page-content">
+                <div class="page-header">
+                    <h1 class="page-title">👴 Ciberseguridad para Adultos Mayores</h1>
+                    <p class="page-subtitle">Navegue con confianza y seguridad. Consejos específicos para protegerse de estafas comunes dirigidas a adultos mayores.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3><span class="card-icon">📞</span> Estafas Telefónicas</h3>
+                        <ul>
+                            <li>Nunca dé información personal por teléfono</li>
+                            <li>Los bancos no llaman pidiendo contraseñas</li>
+                            <li>Cuelgue llamadas sospechosas</li>
+                            <li>Verifique independientemente antes de actuar</li>
+                            <li>Desconfíe de urgencias falsas</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">💳</span> Compras en Línea</h3>
+                        <ul>
+                            <li>Compre solo en sitios conocidos y seguros</li>
+                            <li>Busque el candado de seguridad (https)</li>
+                            <li>No guarde tarjetas en sitios web</li>
+                            <li>Revise sus estados de cuenta regularmente</li>
+                            <li>Use tarjetas con límites bajos para internet</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">📧</span> Correos Sospechosos</h3>
+                        <ul>
+                            <li>No abra archivos adjuntos desconocidos</li>
+                            <li>Verifique remitentes sospechosos</li>
+                            <li>No haga clic en enlaces de correos dudosos</li>
+                            <li>Las empresas no piden datos por email</li>
+                            <li>Cuando dude, pregunte a familiares</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><span class="card-icon">👨‍👩‍👧‍👦</span> Apoyo Familiar</h3>
+                        <ul>
+                            <li>Mantenga comunicación con familiares sobre tecnología</li>
+                            <li>Pida ayuda cuando tenga dudas</li>
+                            <li>Comparta experiencias sospechosas</li>
+                            <li>Aprenda junto a familiares jóvenes</li>
+                            <li>No se sienta avergonzado de preguntar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🛡️ Principio de Seguridad</h3>
+                    <p>Cuando reciba cualquier comunicación pidiendo información personal, dinero o acciones urgentes, PARE, PIENSE y VERIFIQUE. Contacte directamente a la empresa o institución por teléfono usando números oficiales, no los proporcionados en el mensaje sospechoso.</p>
+                </div>
+
+                <div class="warning-box">
+                    <h3>🚨 Estafas Comunes</h3>
+                    <p>Tenga especial cuidado con: llamadas de "soporte técnico", emails de premios de lotería, solicitudes de ayuda de "familiares en problemas", ofertas de inversión "garantizadas" y páginas web que copian sitios bancarios legítimos.</p>
+                </div>
+
+                <section class="SeccionEstadisticas">
+                    <h2>Recursos de Ayuda</h2>
+                    <div class="EstadisticasGrid">
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">📞</div>
+                            <p>Siempre tenga a mano números de contacto oficiales de su banco y instituciones</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">👨‍👩‍👧‍👦</div>
+                            <p>Involucre a familiares jóvenes en su seguridad digital</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">🕐</div>
+                            <p>Tómese su tiempo - las decisiones urgentes suelen ser estafas</p>
+                        </div>
+                        <div class="Estadisticas">
+                            <div class="NumeroEstadisticas">📝</div>
+                            <p>Mantenga un registro de sus cuentas y contraseñas en lugar seguro</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="back-btn-container">
+                    <button class="btn" onclick="showPage('inicio')">← Volver al Inicio</button>
+                </div>
+            </div>
+        </div>
+    </main>
